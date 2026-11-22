@@ -89,25 +89,6 @@ beaconny.net is maintained by members of the <a href="http://future.beaconny.net
   </tr>
 </table>
 
-## Blogs
-
-- [Local Maximum](https://beaconny.net/local-maximum/)
-  - Thoughts on the Future of Opportunity and Equity in Beacon, New York
-
-
-## User Pages
-
-<details>
-  <summary>Click to expand</summary>
-
-  <p>
-    <ul>
-      <li><a href="+derekenos">derekenos</a></li>
-    </ul>
-  </p>
-
-</details>
-
 ## Proposals
 
 - [Interface Research Lab](https://irl.beaconny.net/)
