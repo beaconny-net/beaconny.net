@@ -50,7 +50,7 @@ beaconny.net is maintained by members of the <a href="http://future.beaconny.net
 <table>
   <tr>
     <td>
-      <a href="https://govdocs.beaconny.net/search/index.html?q=">
+      <a href="https://govdocs.beaconny.net/documents">
         <img src="/images/govdocs-screenshot.png" style="width: 250px; max-width: 35vw;">
       </a>
     </td>
