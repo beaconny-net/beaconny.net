@@ -51,12 +51,12 @@ beaconny.net is maintained by members of the <a href="http://future.beaconny.net
   <tr>
     <td>
       <a href="https://govdocs.beaconny.net/search/index.html?q=">
-        <img src="https://user-images.githubusercontent.com/585182/205776225-d6d0e6ab-7634-41e5-92f6-d183ef45d44c.png" style="width: 250px; max-width: 35vw;">
+        <img src="/images/govdocs-screenshot.png" style="width: 250px; max-width: 35vw;">
       </a>
     </td>
     <td style="width: 100%;">
-      <h4><a href="https://govdocs.beaconny.net/search/index.html?q=">City of Beacon Document Archive</a></h4>
-      A fast, searchable archive of local public records. <em>This is still in its prototype stage and only includes data for the years 2016 - 2020.</em>
+      <h4><a href="https://govdocs.beaconny.net/documents">City of Beacon Document Archive</a></h4>
+      A searchable archive of local public records.
     </td>
   </tr>
 </table>
